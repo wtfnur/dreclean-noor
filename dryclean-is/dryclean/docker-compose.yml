@@ -1,0 +1,14 @@
+# PostgreSQL для локального запуска: docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: dryclean
+      POSTGRES_USER: dryclean
+      POSTGRES_PASSWORD: dryclean
+    ports:
+      - "5432:5432"
+    volumes:
+      - dryclean-data:/var/lib/postgresql/data
+volumes:
+  dryclean-data:

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Калькулятор стоимости — Химчистка «ЧистоДом»</title>
+    <!-- Калькулятор стоимости -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Калькулятор стоимости</h1>
+<p class="text-muted">Выберите услуги и количество. Расчёт ориентировочный — точная стоимость определяется при приёме вещей.</p>
+<div id="alert"></div>
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div id="calcRows"></div>
+        <button type="button" id="addRow" class="btn btn-outline-secondary btn-sm mt-2">+ Добавить услугу</button>
+    </div>
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-body">
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="urgent">
+                    <label class="form-check-label" for="urgent">Срочно (+50%, срок в 2 раза меньше)</label>
+                </div>
+                <div class="d-flex justify-content-between"><span>Сумма:</span><strong id="subtotal">0 ₽</strong></div>
+                <div class="d-flex justify-content-between"><span>Наценка за срочность:</span><span id="urgentFee">0 ₽</span></div>
+                <hr>
+                <div class="d-flex justify-content-between fs-5"><span>Итого:</span><strong id="total">0 ₽</strong></div>
+                <div class="small text-muted mt-2">Срок выполнения: <span id="days">—</span></div>
+                <a href="/account/new-order.html" class="btn btn-dc w-100 mt-3" id="orderBtn">Оформить заявку</a>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/calculator.js"></script>
+</body>
+</html>

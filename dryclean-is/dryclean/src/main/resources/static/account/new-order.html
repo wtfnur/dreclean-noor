@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Новая заявка — Химчистка «ЧистоДом»</title>
+    <!-- Новая заявка -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Онлайн-заявка</h1>
+<p class="text-muted">Выберите услуги, филиал и дату, когда принесёте вещи. Окончательную стоимость подтвердит приёмщик.</p>
+<div id="alert"></div>
+<form id="requestForm" novalidate>
+    <div class="row g-3 mb-3">
+        <div class="col-md-6">
+            <label class="form-label" for="branchId">Филиал *</label>
+            <select class="form-select" id="branchId" name="branchId" required><option value="">Выберите филиал</option></select>
+            <div class="invalid-feedback">Выберите филиал</div>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label" for="dropOffDate">Дата сдачи вещей *</label>
+            <input class="form-control" type="date" id="dropOffDate" name="dropOffDate" required>
+            <div class="invalid-feedback">Дата не может быть в прошлом</div>
+        </div>
+    </div>
+    <h2 class="h5">Услуги</h2>
+    <div id="items"></div>
+    <button type="button" id="addItem" class="btn btn-outline-secondary btn-sm mb-3">+ Добавить услугу</button>
+    <div class="mb-3">
+        <label class="form-label" for="comment">Комментарий</label>
+        <textarea class="form-control" id="comment" name="comment" maxlength="1000" rows="3"></textarea>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+        <button class="btn btn-dc" type="submit">Отправить заявку</button>
+        <span>Ориентировочно: <strong id="estimate">0 ₽</strong></span>
+    </div>
+</form>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/new-order.js"></script>
+</body>
+</html>

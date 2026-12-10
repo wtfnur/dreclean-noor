@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Личный кабинет — Химчистка «ЧистоДом»</title>
+    <!-- Личный кабинет -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Личный кабинет</h1>
+<div id="alert"></div>
+<ul class="nav nav-tabs mb-3" role="tablist">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabOrders" type="button">Мои заказы</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabProfile" type="button">Профиль</button></li>
+    <li class="nav-item"><button class="nav-link" id="reviewTabBtn" data-bs-toggle="tab" data-bs-target="#tabReview" type="button">Оставить отзыв</button></li>
+</ul>
+<div class="tab-content">
+    <div class="tab-pane fade show active" id="tabOrders">
+        <div class="d-flex flex-wrap gap-2 align-items-end mb-3">
+            <div>
+                <label class="form-label" for="fStatus">Статус</label>
+                <select class="form-select" id="fStatus"><option value="">Все</option></select>
+            </div>
+            <div>
+                <label class="form-label" for="fFrom">С даты</label>
+                <input class="form-control" type="date" id="fFrom">
+            </div>
+            <div>
+                <label class="form-label" for="fTo">По дату</label>
+                <input class="form-control" type="date" id="fTo">
+            </div>
+            <a href="/account/new-order.html" class="btn btn-dc ms-auto">+ Новая заявка</a>
+        </div>
+        <div id="orders"></div>
+        <div id="orderDetails" class="mt-3"></div>
+    </div>
+    <div class="tab-pane fade" id="tabProfile">
+        <div class="row"><div class="col-lg-6">
+            <div id="profileAlert"></div>
+            <form id="profileForm" class="card card-body" novalidate>
+                <div class="mb-3">
+                    <label class="form-label" for="pFullName">ФИО *</label>
+                    <input class="form-control" id="pFullName" name="fullName" required maxlength="150">
+                    <div class="invalid-feedback">Укажите ФИО</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="pPhone">Телефон *</label>
+                    <input class="form-control" id="pPhone" name="phone" required pattern="^\+?[0-9]{10,15}$">
+                    <div class="invalid-feedback">Телефон: 10–15 цифр</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="pEmail">Email *</label>
+                    <input class="form-control" type="email" id="pEmail" name="email" required maxlength="150">
+                    <div class="invalid-feedback">Введите корректный email</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="pPassword">Новый пароль (оставьте пустым, чтобы не менять)</label>
+                    <input class="form-control" type="password" id="pPassword" name="password" minlength="8" maxlength="100" autocomplete="new-password">
+                    <div class="invalid-feedback">Не короче 8 символов</div>
+                </div>
+                <button class="btn btn-dc" type="submit">Сохранить</button>
+            </form>
+        </div></div>
+    </div>
+    <div class="tab-pane fade" id="tabReview">
+        <div class="row"><div class="col-lg-6">
+            <div id="reviewAlert"></div>
+            <form id="reviewForm" class="card card-body" novalidate>
+                <div class="mb-3">
+                    <label class="form-label" for="rRating">Оценка *</label>
+                    <select class="form-select" id="rRating" name="rating" required>
+                        <option value="5">5 — отлично</option><option value="4">4 — хорошо</option>
+                        <option value="3">3 — нормально</option><option value="2">2 — плохо</option>
+                        <option value="1">1 — очень плохо</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="rText">Текст отзыва *</label>
+                    <textarea class="form-control" id="rText" name="text" required maxlength="1000" rows="4"></textarea>
+                    <div class="invalid-feedback">Напишите текст отзыва</div>
+                </div>
+                <button class="btn btn-dc" type="submit">Отправить на модерацию</button>
+            </form>
+        </div></div>
+    </div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/account.js"></script>
+</body>
+</html>

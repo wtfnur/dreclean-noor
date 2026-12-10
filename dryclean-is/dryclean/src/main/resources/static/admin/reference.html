@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Справочники — Химчистка «ЧистоДом»</title>
+    <!-- Справочники -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Справочники</h1>
+<ul class="nav nav-tabs mb-3" id="refTabs">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tServices" type="button">Услуги</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tCategories" type="button">Категории</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tFabrics" type="button">Ткани</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tBranches" type="button">Филиалы</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tFaq" type="button">FAQ</button></li>
+</ul>
+<div class="tab-content">
+    <div class="tab-pane fade show active" id="tServices"></div>
+    <div class="tab-pane fade" id="tCategories"></div>
+    <div class="tab-pane fade" id="tFabrics"></div>
+    <div class="tab-pane fade" id="tBranches"></div>
+    <div class="tab-pane fade" id="tFaq"></div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/crud.js"></script>
+<script src="/js/pages/reference-admin.js"></script>
+</body>
+</html>

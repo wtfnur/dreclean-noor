@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Модерация отзывов — Химчистка «ЧистоДом»</title>
+    <!-- Модерация отзывов -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Модерация отзывов</h1>
+<div id="alert"></div>
+<div class="form-check form-switch mb-2">
+    <input class="form-check-input" type="checkbox" id="onlyHidden">
+    <label class="form-check-label" for="onlyHidden">Только неопубликованные</label>
+</div>
+<div id="reviews"></div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/reviews-admin.js"></script>
+</body>
+</html>

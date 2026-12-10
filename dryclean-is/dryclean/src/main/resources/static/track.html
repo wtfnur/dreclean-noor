@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Отследить заказ — Химчистка «ЧистоДом»</title>
+    <!-- Отследить заказ -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<div class="row justify-content-center">
+    <div class="col-md-7 col-lg-5">
+        <h1 class="h3 mb-3">Отследить заказ</h1>
+        <form id="trackForm" class="card card-body mb-3" novalidate>
+            <div class="mb-2">
+                <label class="form-label" for="number">Номер заказа</label>
+                <input class="form-control" id="number" name="number" required maxlength="40" placeholder="DC-00007">
+                <div class="invalid-feedback">Введите номер заказа</div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="phone">Телефон, указанный при оформлении</label>
+                <input class="form-control" id="phone" name="phone" required pattern="^\+?[0-9]{10,15}$" placeholder="+79000000004">
+                <div class="invalid-feedback">Телефон: 10–15 цифр</div>
+            </div>
+            <button class="btn btn-dc" type="submit">Проверить</button>
+        </form>
+        <div id="result"></div>
+    </div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/track.js"></script>
+</body>
+</html>

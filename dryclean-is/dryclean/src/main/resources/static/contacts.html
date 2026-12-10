@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты — Химчистка «ЧистоДом»</title>
+    <!-- Контакты -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Контакты и филиалы</h1>
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div id="branches" class="row g-3 mb-4"></div>
+        <iframe class="map-frame" title="Карта"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=37.55%2C55.72%2C37.70%2C55.79&amp;layer=mapnik"></iframe>
+    </div>
+    <div class="col-lg-5">
+        <div class="card">
+            <div class="card-body">
+                <h2 class="h5">Заказать обратный звонок</h2>
+                <div id="cbAlert"></div>
+                <form id="callbackForm" novalidate>
+                    <div class="mb-2">
+                        <label class="form-label" for="cbName">Имя *</label>
+                        <input class="form-control" id="cbName" name="name" required maxlength="100">
+                        <div class="invalid-feedback">Укажите имя</div>
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label" for="cbPhone">Телефон *</label>
+                        <input class="form-control" id="cbPhone" name="phone" required pattern="^\+?[0-9]{10,15}$" placeholder="+79001234567">
+                        <div class="invalid-feedback">Телефон: 10–15 цифр, допускается + в начале</div>
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label" for="cbComment">Комментарий</label>
+                        <textarea class="form-control" id="cbComment" name="comment" maxlength="500" rows="3"></textarea>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="cbConsent" name="consent" required>
+                        <label class="form-check-label" for="cbConsent">Согласен(на) на обработку персональных данных *</label>
+                        <div class="invalid-feedback">Необходимо согласие</div>
+                    </div>
+                    <button class="btn btn-dc" type="submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/contacts.js"></script>
+</body>
+</html>

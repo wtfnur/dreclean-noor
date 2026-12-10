@@ -1,0 +1,33 @@
+# Настройки приложения ИСС химчистки
+server:
+  port: 8080
+  error:
+    whitelabel:
+      enabled: false
+  servlet:
+    session:
+      timeout: 60m
+
+spring:
+  application:
+    name: dryclean-is
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/dryclean}
+    username: ${DB_USER:dryclean}
+    password: ${DB_PASSWORD:dryclean}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+  flyway:
+    enabled: true
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+logging:
+  level:
+    ru.dryclean: INFO

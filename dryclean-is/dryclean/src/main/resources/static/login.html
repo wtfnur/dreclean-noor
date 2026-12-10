@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход — Химчистка «ЧистоДом»</title>
+    <!-- Вход -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-4">
+        <h1 class="h3 mb-3">Вход</h1>
+        <div id="alert"></div>
+        <form id="loginForm" class="card card-body" novalidate>
+            <div class="mb-3">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" type="email" id="email" name="email" required autocomplete="username">
+                <div class="invalid-feedback">Введите email</div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="password">Пароль</label>
+                <input class="form-control" type="password" id="password" name="password" required autocomplete="current-password">
+                <div class="invalid-feedback">Введите пароль</div>
+            </div>
+            <button class="btn btn-dc w-100" type="submit">Войти</button>
+            <div class="small text-center mt-3">Нет аккаунта? <a href="/register.html">Зарегистрируйтесь</a></div>
+        </form>
+        <div class="small text-muted mt-3">
+            Демо-доступ (пароль <code>password123</code>): client@dryclean.ru, reception@dryclean.ru,
+            master@dryclean.ru, admin@dryclean.ru
+        </div>
+    </div>
+</div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/auth.js"></script>
+</body>
+</html>

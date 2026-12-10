@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Очередь работ — Химчистка «ЧистоДом»</title>
+    <!-- Очередь работ -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="app-header"></header>
+<main class="container py-4">
+<h1 class="h3 mb-3">Очередь работ</h1>
+<div id="alert"></div>
+<form id="filters" class="row g-2 align-items-end mb-3" novalidate>
+    <div class="col-md-3">
+        <label class="form-label" for="fBranch">Филиал</label>
+        <select class="form-select" id="fBranch"><option value="">Все</option></select>
+    </div>
+    <div class="col-md-3">
+        <label class="form-label" for="fReady">Готовность до</label>
+        <input class="form-control" type="date" id="fReady">
+    </div>
+    <div class="col-md-3">
+        <label class="form-label" for="fStatus">Статус</label>
+        <select class="form-select" id="fStatus">
+            <option value="">Принят и в работе</option>
+            <option value="ACCEPTED">Принят</option>
+            <option value="IN_PROGRESS">В работе</option>
+        </select>
+    </div>
+</form>
+<div id="queue"></div>
+<div id="pager" class="mt-2"></div>
+</main>
+<footer id="app-footer"></footer>
+<script src="/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/pages/queue.js"></script>
+</body>
+</html>
